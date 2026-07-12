@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--navbar-->
+    <section class="container-fluid content mt-0 pt-0">
+        <header>
+            <nav class="navbar navbar-expand-lg">
+               <div class="container">
+                <img src="assets/logo1.png" class="logo" alt="">
+                <button class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse">
+                    <span class="navbar-toggler-icon text-white"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                     <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#register" data-bs-toggle="modal" class="nav-link">Sign in</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#more" data-bs-toggle="offcanvas" class="nav-link">Contact Us</a>
+                    </li>
+                </ul>
+                </div>
+               </div>
+            </nav>
+      </header>
+
+        <div class="row banner p-5">
+            <div class="col-6">
+                <h2 class="pb-2">Brew &<span class="text-warning"> Bites</span> :)</h2>
+                <h4 class="pb-2">Good Food, Great Coffee, Better Mood</h4>
+                <h6>Coffee | Pizza | Burgers | Salads | Pasta</h6>
+                <button>Explore Menu</button>
+            </div>
+        </div>
+
+    </section>
+
+     <!-- register modal starts-->  
+     <div class="modal fade" id="register" data-bs-backdrop="static">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Register</h3>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div><p class="text-muted text-center">login to get 50% Off</p></div>
+                <div class="modal-body">
+                    <div class="col-12">
+                        <form action="">
+                          <div class="form-floating mb-3">
+                              <input type="text" placeholder="" class="form-control"/>
+                               <label for="">Enter Name</label>
+                          </div>
+                            <div class="form-floating mb-3">
+                              <input type="text" placeholder="" class="form-control"/>
+                               <label for="">Mobile Number </label>
+                          </div>
+                             <div class="form-floating mb-3">
+                              <input type="text" placeholder="Enter Email" class="form-control"/>
+                               <label for="">Enter Email Address</label>
+                          </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div><button>Sign In</button>
+                    <p>Already Have an Account <button>login</button></p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- register modal ends-->
+
+     <!--offcanvas starts-->
+     <div class="offcanvas offcanvas-end" id="more" data-bs-backdrop="static">
+        <div class="offcanvas-header">
+            <h2 class="text-secondary">Contact Us</h2>
+            <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+             <div class="col-12">
+                        <form action="">
+                          <div class="form-floating mb-3">
+                              <input type="text" placeholder="" class="form-control"/>
+                               <label for="">Enter Name</label>
+                          </div>
+                            <div class="form-floating mb-3">
+                              <input type="text" placeholder="" class="form-control"/>
+                               <label for="">Mobile Number </label>
+                          </div>
+                             <div class="form-floating mb-3">
+                              <input type="text" placeholder="Enter Email" class="form-control"/>
+                               <label for="">Enter Email Address</label>
+                          </div>
+                           <div class="form-floating mb-3">
+                              <input type="text" placeholder="" class="form-control"/>
+                               <label for="">Enter Message</label>
+                               <button class="mt-3">Submit</button>
+                          </div>
+                        </form>
+                    </div>
+        </div>
+     </div>
+   <!--offcanvas ends-->
+
+     <!--about us-->
+    <section class="container p-5  ">
+           <h2>About Our Cafe</h2>
+        <div class="row">
+            <div class="col-lg-8">
+                <p>At Brew & Bites Café, we believe that great food and good coffee bring people together. Our café is designed to be a cozy escape where you can relax, work, or spend quality time with friends and family. From rich, aromatic coffee to mouth-watering pizzas, burgers, fresh salads, and delicious pasta, every dish is prepared with high-quality ingredients and a passion for taste. Whether you're starting your day with a coffee or ending it with a satisfying meal, Brew & Bites is your perfect spot.</p>
+                <p>At Brew Haven, we believe coffee is more than just a drink—it's an experience. Established with a passion for quality and comfort, we serve freshly brewed coffee, delicious snacks, and a warm atmosphere that feels like home.</p>
+                <button>know More</button>
+            </div>
+            <div class="col-lg-4">
+                <img src="assets/cafe.jpg" class="w-100" alt="">
+            </div>
+        </div>
+    </section>
+    <!--about us-->
+
+     <!--grid system-->
+    <section class="container py-5 text-center mt-0">
+        <h2 class="fw-bold mb-3">Our Special Highlights</h2>
+        <h6>Discover the flavors that make Brew & Bites Café special</h6>
+        <div class="row mt-3">
+            <div class="col-md-6 col-xl-3 mb-3">
+              <div class="card shadow">
+                 <img src="assets/cofeee.png" class="w-100" alt="">
+                <div class="card-body">
+                      <h3>COFFEE</h3>
+                    <h5>Our Promise</h5>
+                   <p>Freshly brewed coffee crafted to deliver rich aroma and perfect flavor in every sip.</p>
+                </div>
+              </div>
+             </div>
+             <div class="col-md-6 col-xl-3 mb-3">
+              <div class="card shadow">
+                <img src="assets/piza.png" alt="">
+                <div class="card-body">
+                      <h3>PIZZA</h3>
+                    <h5>Cheesy Delight Pizza</h5>
+                    <p>Hot, cheesy pizzas made with fresh ingredients for a truly satisfying bite.</p>
+                </div>
+              </div>
+             </div>
+             <div class="col-md-6 col-xl-3 mb-3">
+              <div class="card shadow">
+                <img src="assets/burger.png" class="w-75" alt="">
+                <div class="card-body">
+                      <h3>BURGERS</h3>
+                    <h5>Juicy & Crispy Burgers</h5>
+                    <p>Juicy burgers packed with flavor, layered with fresh veggies and delicious sauces.</p>
+                </div>
+             </div>
+             </div>
+             <div class="col-md-6 col-xl-3 mb-3">
+              <div class="card shadow">
+                <img src="assets/pastaa.png" class="w-75" alt="">
+                <div class="card-body">
+                      <h3>PASTA</h3>
+                    <h5>Creamy Pasta Specials</h5>
+                  <p>Creamy and flavorful pasta cooked to perfection with authentic sauces.</p>
+                </div>
+              </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--offers-->
+         <h2 class="text-center"> 💥Special Offers💥</h2>
+    <section class="container mt-3 offer">
+        <div class="p-5">
+            <h5 class="mb-3">Special Combo Offer</h5>
+            <h6>Pizza + Coffee</h6>
+            <p>Just ₹399</p>
+            <button>Order Now</button>
+        </div>
+    </section>
+
+
+     <section class="p-5 bg-light text-center products">
+        <div class="container">
+            <h3 class="text-secondary"> OUR MENU</h3>
+            <h1>Featured Timespieces</h1>
+            <p>Explore our latest stylist Watches</p>
+            <button>COFFEE</button>
+            <button>PIZZA</button>
+            <button>BURGERS</button>
+            <button>SALADS</button>
+            <button>PASTA</button>
+            <div class="row mt-5">
+                <div class="col-md-6 col-lg-4 col-xl-3 mb-5 ">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/f1/4e/70/f14e7007806beed9f34ff9cf733e5e52.jpg"  alt=""></div>
+                        <div class="card-body p-0">
+                            <h5 class="brand">Espresso </h5>
+                            <p>Strong and bold classic coffee shot</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹120</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/736x/f0/65/5f/f0655f2737da76be9b4ac435c65e3d9b.jpg"  alt=""></div>
+                        <div class="card-body">
+                            <h5 class="brand">Cappuccino</h5>
+                            <h6>Perfect blend of espresso, milk, and foam</h6>
+                            <p>★★★★☆(234)</p>
+                            <p>₹180</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5 ">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/6c/c0/ed/6cc0edbc9fd316df18c7b5efce05781d.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Latte</h5>
+                           <p>Smooth and creamy coffee delight</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹200</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/b6/d0/48/b6d0483d48ee43b21c605a668cb07a6f.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Margherita Pizza</h5>
+                            <p>Classic cheese and tomato pizza</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹250</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/87/d3/dc/87d3dc0225d21869daf72e1f9a198ba4.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Farmhouse Pizza</h5>
+                            <p>Loaded with fresh veggies and cheese</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹350</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/736x/cf/63/7d/cf637da6ea699845769cc6c26ac8935b.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Cheese Burst Pizza</h5>
+                            <p>Extra cheesy and full of flavor</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹400</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/236x/ee/94/fb/ee94fbf8a73a01448d62fee7899e9d5e.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Veg Burger</h5>
+                            <p>Crispy veg patty with fresh veggies</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹150</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/736x/e2/29/ef/e229efd0283d5f4d8df255d10fc9833f.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Cheese Burger</h5>
+                           <p>Loaded with cheese and juicy fillings</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹180</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/736x/c9/c5/01/c9c5013a47c78dde12d22a8659cdb945.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Chicken Burger</h5>
+                           <p>Crispy chicken with special sauce</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹220</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/dd/ef/99/ddef99d325955301fca7f2a9c4753d75.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Green Salad</h5>
+                           <p>Fresh vegetables with light dressing</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹120</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/736x/f9/be/a1/f9bea17b6ace81729c5183fe4793c44b.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Caesar Salad</h5>
+                           <p>Classic salad with creamy dressing</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹180</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/c0/2d/59/c02d5949b1b2eb0f6fe97713173410f3.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Fruit Salad</h5>
+                           <p>Mix of fresh seasonal fruits</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹160</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/4f/10/da/4f10da5c58089b7e57ef33222272ade1.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">White Sauce Pasta</h5>
+                           <p>Creamy and rich pasta delight</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹220</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/68/4c/a1/684ca1498560c84097bebc3805da551b.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Red Sauce Pasta</h5>
+                           <p>Tangy and flavorful tomato pasta</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹200</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/1200x/ac/cb/ed/accbed10ef964e71048070db9dffbf95.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Alfredo Pasta</h5>
+                           <p>Smooth, cheesy, and delicious</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹250</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4 col-xl-3 mb-5">
+                    <div class="card">
+                        <div class="card-img"><img class="w-100" src="https://i.pinimg.com/736x/07/65/41/076541633b1a7a6b17b969bbc4241534.jpg"  alt=""></div>
+                        <div class="card-body">
+                           <h5 class="brand">Cheese Burger</h5>
+                           <p>Loaded with cheese and juicy fillings</p>
+                            <p>★★★★☆(234)</p>
+                            <p>₹180</p>
+                            <button data-bs-target="#knowmore" data-bs-toggle="modal">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+     <!--carousel starts-->
+    <section class="container-fluid">
+        <div class=" container carousel side" id="mainslider" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button data-bs-target="#mainslider" data-bs-slide-to="0" class="active"></button>
+                <button data-bs-target="#mainslider" data-bs-slide-to="1" class="active"></button>
+                <button data-bs-target="#mainslider" data-bs-slide-to="2" class="active"></button>
+                <button data-bs-target="#mainslider" data-bs-slide-to="3" class="active"></button>
+                <button data-bs-target="#mainslider" data-bs-slide-to="4" class="active"></button>
+            </div>
+            <h2 class="text-center">Our Reviews</h2>
+            <div class="carousel-inner text-center">
+                <div class="carousel-item active">
+                    <div>
+                          <img src="assets/smile.avif" class="rounded-circle img-fluid" alt="">
+                        <h5>Amazing</h5>
+                        <p>"Best coffee in town! The ambience is amazing."</p>
+                        <p>– Rahul Sharma</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div>
+                        <img src="https://i.pinimg.com/736x/a7/1a/77/a71a7776caa4b122863c5b220a053626.jpg" class=" rounded-circle img-fluid" alt="">
+                        <h5>Stress-Free</h5>
+                        <p>“Loved the coffee and pizza, everything tasted perfect.”</p>
+                        <p>– Sneha Reddy</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div>
+                        <img src="https://i.pinimg.com/736x/5f/5f/3c/5f5f3c82349c1dd8552ffa7e97423fb2.jpg" class="rounded-circle img-fluid" alt="">
+                        <h5>Fantastic</h5>
+                        <p>“Pasta was creamy and the service was excellent.”</p>
+                        <p>– Arjun Verma</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div>
+                        <img src="https://i.pinimg.com/1200x/c3/30/39/c330394c3a7d403b3c189c91940561da.jpg" class="rounded-circle img-fluid" alt="">
+                        <h5>Delicious</h5>
+                        <p>“The burgers were juicy and full of flavor.”</p>
+                        <p>– Priya Nair</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div>
+                        <img src="https://i.pinimg.com/736x/f1/2f/37/f12f37a580349c171e0cb7ff6f3e8331.jpg" class="rounded-circle img-fluid" alt="">
+                        <h5>Highly Recommended</h5>
+                        <p>“Great place to relax with friends and enjoy good food.”</p>
+                        <p>– Kiran Patel</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#mainslider">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#mainslider">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+    <!--carousel ends-->
+
+<!--Acordion-->
+<div class="accordion mt-5" id="accordionExample">
+    <h2 class="text-center">Frequently Asked Questions</h2>
+ <div class="container">
+     <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        1. What makes your café special compared to others?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <p>At <strong>Brew & Bites Café,</strong> we combine a cozy ambience with a diverse menu that includes coffee, pizza, burgers, pasta, and salads. Our focus on quality ingredients and customer experience makes every visit memorable.</p>
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        2. Do you offer customization in food orders?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <p>Yes, customers can customize their meals based on preferences, such as extra cheese, less spice, or ingredient choices wherever possible.</p>
+    </div>
+  </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        3. Do you have combo offers or special deals?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <p>Yes, we regularly provide exciting combo deals like coffee with pizza or burger meals at special prices. These offers are perfect for enjoying more at less cost.</p>
+      </div>
+    </div>
+  </div>
+ </div>
+
+</div> 
+<!--Acordion--> 
+
+ <!--grid system-->
+    <section class="container mt-5 choose">
+        <h2 class="text-center">Why Choose Us</h2>
+        <div class="row mt-3">
+            <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                <div class="card shadow p-3">
+                   <div class="card-header"> <h6>☕ Premium Quality Coffee</h6></div>
+                    <div class="card-body">
+                        <p>We serve freshly brewed coffee made from carefully selected beans to ensure rich aroma and perfect taste in every cup.</p>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                <div class="card shadow p-3">
+                    <div class="card-header"><h6>🍕 Delicious & Fresh Food</h6></div>
+                    <div class="card-body">
+                       <p>Our menu offers a wide variety of pizzas, burgers, pasta, and salads, all prepared fresh with high-quality ingredients.</p>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                <div class="card shadow p-3">
+                   <div class="card-header"> <h6>🛋 Cozy & Relaxing Ambience</h6></div>
+                    <div class="card-body">
+                        <p>Enjoy a comfortable and stylish environment that’s perfect for hanging out, working, or spending quality time.</p>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-6 col-lg-4 col-xl-3 mb-3">
+                <div class="card shadow p-3">
+                    <div class="card-header">
+                        <h6>⚡ Fast & Friendly Service</h6>
+                    </div>
+                    <div class="card-body">
+                       <p>Our team is dedicated to providing quick service with a smile, ensuring a pleasant experience every time you visit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container mt-5">
+            <h2 class="text-center">Our Location</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.330471286411!2d78.48269840943641!3d17.44388990110851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9a0e118c4bb1%3A0x8c336787a1e42b9c!2sOsmania%20University%20PG%20College!5e0!3m2!1sen!2sin!4v1783511778579!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </section>
+
+ <footer class="container-fluid foot mt-5">
+   <div class="container">
+     <img src="assets/logo1.png" class="logo" alt="">
+     <div class="row">
+            <div class="col-4">
+                    <h2>Brew &<span class="text-warning text-center"> Bites</span> :)</h2>
+                    <p>Brew & Bites Café is your go-to place for great coffee, delicious food, and a relaxing atmosphere.</p>
+            </div>
+            <div class="col-4">
+              <h4>Quick Links:</h4> 
+                 <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>  
+            </div>
+            <div class="col-4">
+                <h3>Social Media</h3>
+                <h6>Follow us for updates and offers</h6>
+                <img class="w-25" src="https://www.iconpacks.net/icons/2/free-instagram-logo-icon-3497-thumb.png" alt="">
+                <img class="w-25" src="https://www.iconpacks.net/icons/1/free-youtube-icon-123-thumb.png" alt="">
+                <img class="w-25" src="https://www.pngarts.com/files/10/Vector-Facebook-Logo-Black-And-White-PNG-Background-Image.png" alt="">
+                
+            </div>
+            
+        </div>
+       <hr class="my-4" />
+
+          <div class="text-center">
+            <p class="mb-0">
+              © 2026 GlobeTrail. All Rights Reserved for laxmirade.
+            </p>
+          </div>
+
+    </div>
+   
+ </footer>
+
+</body>
+</html>

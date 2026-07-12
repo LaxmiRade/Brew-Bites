@@ -1,0 +1,131 @@
+ a{
+    color: white !important; 
+    width: 100px;
+    text-align: center;
+}
+
+a:hover{
+    background-color:  rgb(199, 135, 17);
+    color: white;
+    border-radius: 5px;
+}
+
+.logo{
+    width: 150px;
+
+}
+
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.banner button{
+    color: white;
+    border: 1px solid white;
+}
+
+.banner button:hover{
+    background-color: rgb(199, 135, 17);
+}
+
+.banner h6{
+    letter-spacing: 5px;
+    padding-bottom: 10px;
+}
+
+.content{
+    height: 100vh;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.749), rgba(0, 0, 0, 0.726)), url(assets/image.png);
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+
+.hone{
+    color: rgb(90, 5, 5);
+
+}
+
+button{
+    width: 150px;
+    height: 50px;
+    border: 1px solid rgb(75, 6, 6);
+    border-radius: 5px;
+    padding: 10px;
+    background-color: transparent;
+}
+
+button:hover{
+    background-color: rgb(68, 6, 6);
+    color: white;
+}
+
+.card{
+    height: 100%;
+}
+
+@media (max-width:992px){
+    .banner h6{
+        font-size: 15px;
+        font-weight: 10;
+    }
+    .banner h2{
+        font-size: 25px;
+    }
+    .banner h4{
+        font-size: 25px;
+        font-weight: 10;
+    }
+  
+}
+
+.offer{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.671), rgba(0, 0, 0, 0.626)), url(assets/pizacofee.jpeg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.offer button {
+    color: white;
+    border: 1px solid white;
+}
+
+.products .card:hover{
+    transform: translateY(-10px);
+    box-shadow: 1px 1px 10px 5px lightgrey;
+}
+
+
+.carousel{
+    height: 300px;
+}
+
+.carousel img{
+      width: 120px;
+     height: 120px;
+     object-fit: cover;
+}
+
+.carousel button{
+    background-color: rgb(165, 151, 124);
+}
+
+.choose .card .card-header {
+    background-color: rgba(128, 108, 96, 0.82);
+    color: white;
+}
+
+.foot{
+    height: auto;
+    background-color: rgb(116, 111, 98);
+    color: white;
+}
+
